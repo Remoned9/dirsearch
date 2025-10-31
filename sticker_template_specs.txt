@@ -1,0 +1,233 @@
+STICKER DESIGN TEMPLATE SPECIFICATIONS
+======================================
+
+STANDARD STICKER SIZES (at 300 DPI)
+-----------------------------------
+
+Small Stickers:
+- 1 inch (25mm) = 300 x 300 pixels
+- 1.5 inch (38mm) = 450 x 450 pixels
+- 2 inch (51mm) = 600 x 600 pixels
+
+Medium Stickers:
+- 2.5 inch (64mm) = 750 x 750 pixels
+- 3 inch (76mm) = 900 x 900 pixels
+- 4 inch (102mm) = 1200 x 1200 pixels
+
+Large Stickers:
+- 5 inch (127mm) = 1500 x 1500 pixels
+- 6 inch (152mm) = 1800 x 1800 pixels
+
+PRINT SHEET LAYOUTS (300 DPI)
+-----------------------------
+
+A4 Sheet (210 x 297mm):
+- Dimensions: 2480 x 3508 pixels
+- Printable area: 2362 x 3390 pixels (with 5mm margins)
+
+US Letter (8.5 x 11 inches):
+- Dimensions: 2550 x 3300 pixels
+- Printable area: 2430 x 3180 pixels (with 5mm margins)
+
+DESIGN LAYERS STRUCTURE
+-----------------------
+
+Layer 1: Background (transparent)
+Layer 2: Main artwork/cartoon design
+Layer 3: Outline/stroke (3-5px black or dark color)
+Layer 4: White border (2-3mm)
+Layer 5: Cut line (red stroke, 1px, for reference)
+
+BLEED AND SAFE ZONES
+--------------------
+
+Bleed: 3mm (35 pixels at 300 DPI) beyond final cut size
+Safe Zone: 3mm (35 pixels at 300 DPI) inside cut line
+White Border: 2-3mm (24-35 pixels at 300 DPI)
+
+EXAMPLE: 3-inch circular sticker
+- Final size: 3 inches (900px)
+- With bleed: 3.24 inches (970px)
+- Safe zone: 2.76 inches (830px)
+- Design area: 2.5 inches (750px) with white border
+
+COLOR SPECIFICATIONS
+-------------------
+
+For Printing:
+- Color Mode: CMYK
+- Black: C=0, M=0, Y=0, K=100
+- Rich Black: C=60, M=40, Y=40, K=100
+- Avoid: RGB colors (will shift when printed)
+
+For Digital/Screen:
+- Color Mode: RGB
+- Use vibrant, saturated colors
+- Convert to CMYK before printing
+
+FILE EXPORT SETTINGS
+-------------------
+
+PNG Export:
+- Resolution: 300 DPI
+- Color: RGB (for preview) or CMYK (for print)
+- Transparency: Enabled
+- Compression: None or minimal
+
+PDF Export:
+- Resolution: 300 DPI
+- Color: CMYK
+- Embed fonts: Yes
+- Compression: Minimal
+- Bleed: 3mm
+
+SVG Export (for cut lines):
+- Convert text to paths
+- Simplify paths
+- Single stroke for cut line
+- No fill, only stroke
+
+CUTTING MACHINE SETTINGS
+------------------------
+
+Cricut Settings:
+- Material: Sticker Paper or Printable Vinyl
+- Pressure: Default or More
+- Blade: Fine Point Blade
+- Print then Cut: Enabled
+- Registration marks: Required
+
+Silhouette Settings:
+- Material: Sticker Paper
+- Blade: 1-2 (AutoBlade)
+- Speed: 5-8
+- Force: 3-8
+- Passes: 1-2
+
+STICKER SHEET LAYOUT GUIDE
+--------------------------
+
+Spacing between stickers: 5-10mm (60-120 pixels at 300 DPI)
+Margin from page edge: 5mm (60 pixels at 300 DPI)
+
+Example A4 layout for 2-inch stickers:
+- Columns: 3 stickers
+- Rows: 5 stickers
+- Total: 15 stickers per sheet
+- Spacing: 8mm between each
+
+RECOMMENDED FONTS FOR STICKERS
+------------------------------
+
+Bold and readable fonts:
+- Minimum size: 8pt (11 pixels at 300 DPI)
+- Recommended: 12pt+ (16+ pixels)
+- Style: Bold, sans-serif
+- Avoid: Thin fonts, script fonts under 14pt
+
+QUALITY CHECKLIST
+-----------------
+
+Before printing:
+☐ Resolution is 300 DPI
+☐ Color mode is CMYK
+☐ All text is readable
+☐ Outlines are 3-5px thick
+☐ White border is added (if desired)
+☐ Cut line is visible
+☐ Bleed is included
+☐ File is saved in correct format
+☐ Test print completed
+☐ Colors look correct on test print
+
+COMMON STICKER SHAPES
+---------------------
+
+Circle: Most popular, easy to cut
+Square/Rectangle: Simple, efficient use of space
+Rounded Rectangle: Softer look, easy to cut
+Custom Shape: Follows design outline, more complex
+
+KISS-CUT vs DIE-CUT
+-------------------
+
+Kiss-Cut:
+- Cuts through sticker only, not backing
+- Leaves white border visible
+- Easier to peel
+- Professional look
+
+Die-Cut:
+- Cuts exactly around design
+- No border (or minimal)
+- Follows custom shape
+- More material waste
+
+MATERIAL RECOMMENDATIONS
+-----------------------
+
+Indoor Use:
+- Paper sticker (glossy or matte)
+- Lifespan: 6-12 months
+
+Outdoor Use:
+- Vinyl sticker
+- Waterproof
+- UV resistant
+- Lifespan: 2-5 years
+
+Laptop/Phone:
+- Vinyl or laminated paper
+- Removable adhesive
+- Matte finish (less glare)
+
+Water Bottles:
+- Vinyl (waterproof)
+- Dishwasher-safe vinyl (premium)
+- Glossy finish
+
+COST ESTIMATION
+--------------
+
+DIY Hand-Cut (per sticker):
+- Sticker paper: $0.10-0.30
+- Ink: $0.05-0.15
+- Time: 2-5 minutes each
+- Total: $0.15-0.45 + time
+
+DIY Machine-Cut (per sticker):
+- Materials: $0.15-0.40
+- Machine cost: $200-400 (one-time)
+- Time: 30 seconds each
+- Total: $0.15-0.40 + time
+
+Professional Service (per sticker):
+- Small orders (50): $0.50-1.50 each
+- Medium orders (250): $0.30-0.80 each
+- Large orders (1000+): $0.15-0.40 each
+- No time investment
+
+TROUBLESHOOTING DIMENSIONS
+--------------------------
+
+If stickers are too small:
+- Increase DPI (300 minimum)
+- Design at actual size
+- Scale up before printing
+
+If stickers are too large:
+- Check print settings (fit to page OFF)
+- Verify document size matches design
+- Use actual size printing option
+
+If colors are wrong:
+- Convert RGB to CMYK
+- Use printer color profile
+- Calibrate monitor
+- Do test prints
+
+If cuts are off:
+- Recalibrate cutting machine
+- Check registration marks
+- Ensure paper doesn't shift
+- Use correct material setting
